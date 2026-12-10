@@ -1,0 +1,429 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jaime Cifuentes E. · Químico Farmacéutico</title>
+<meta name="description" content="Químico farmacéutico (UC). Farmacia clínica, sistemas de gestión de farmacia (Farmapp) y contenido sobre medicamentos para redes sociales (@farmapply).">
+<meta property="og:title" content="Jaime Cifuentes E. · Químico Farmacéutico">
+<meta property="og:description" content="Farmacia clínica · Sistemas de gestión · Contenido y diseño para redes">
+<meta property="og:image" content="foto-ancha.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='6' y='22' width='52' height='20' rx='10' fill='%230b6e6e'/%3E%3Crect x='6' y='22' width='26' height='20' rx='10' fill='%23e2543a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--teal:#0b6e6e;--teal2:#0f8a86;--mint:#e6f3f1;--navy:#14303a;--ink:#24343b;--muted:#5d6f75;--coral:#e2543a;--line:#d6e7e3;--bg:#f7fbfa;--card:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--mint:#123a3a;--navy:#e9f4f2;--ink:#d3e2df;--muted:#93aaa6;--line:#23423f;--bg:#0c1b1d;--card:#122629;--teal:#3fb3aa;--teal2:#58c8be}}
+:root[data-theme="dark"]{--mint:#123a3a;--navy:#e9f4f2;--ink:#d3e2df;--muted:#93aaa6;--line:#23423f;--bg:#0c1b1d;--card:#122629;--teal:#3fb3aa;--teal2:#58c8be}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:var(--ink);background:var(--bg);line-height:1.55;font-size:16px}
+a{color:var(--teal)}
+img{max-width:100%;display:block}
+.w{max-width:1120px;margin:0 auto;padding:0 20px}
+/* barra */
+nav.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav.top .w{display:flex;align-items:center;gap:20px;height:60px}
+.logo{font-weight:800;color:var(--navy);text-decoration:none;display:flex;align-items:center;gap:8px;white-space:nowrap}
+.logo sup{color:var(--coral);font-size:.6em}
+.cap{width:30px;height:13px;border-radius:7px;background:linear-gradient(90deg,var(--coral) 50%,#fff 50%);border:2px solid var(--navy);transform:rotate(-25deg);flex:none}
+nav.top ul{display:flex;gap:18px;list-style:none;margin:0 0 0 auto;padding:0}
+nav.top ul a{text-decoration:none;color:var(--muted);font-weight:600;font-size:14px}
+nav.top ul a:hover{color:var(--teal)}
+@media (max-width:760px){nav.top ul{display:none}}
+/* portada */
+.hero{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b6e6e,#0a5a5c 60%,#14303a)}
+.hero::before{content:"";position:absolute;left:0;top:0;bottom:0;width:10px;background:var(--coral)}
+.hero .w{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding-top:64px;padding-bottom:64px}
+.hero .kick{color:#bfe6e0;letter-spacing:.25em;text-transform:uppercase;font-size:12px;font-weight:700}
+.hero h1{color:#fff;font-size:clamp(38px,5.2vw,56px);line-height:1.02;margin:12px 0 14px;font-weight:800;letter-spacing:-.02em}
+.hero h1 sup{color:var(--coral);font-size:.35em;vertical-align:top;position:relative;top:.4em}
+.hero .sub{color:#e6f6f3;font-size:clamp(17px,2.2vw,21px);font-weight:500;margin:0 0 22px}
+.hero .pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.hero .pill{border:1.5px solid #8fd1c8;color:#e6f6f3;border-radius:30px;padding:5px 13px;font-size:13px;font-weight:600}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 20px;border-radius:30px;font-weight:700;text-decoration:none;font-size:15px;border:2px solid transparent}
+.btn.p{background:var(--coral);color:#fff}
+.btn.p:hover{filter:brightness(1.08)}
+.btn.g{border-color:#fff;color:#fff}
+.btn.g:hover{background:rgba(255,255,255,.12)}
+.hero .ph{position:relative}
+.hero .ph img{border-radius:22px;box-shadow:0 20px 50px rgba(0,0,0,.35);aspect-ratio:4/3.4;object-fit:cover;object-position:55% 20%;width:100%}
+.hero .tag{position:absolute;left:-18px;bottom:22px;background:#fff;color:#14303a;border-radius:14px;padding:12px 16px;box-shadow:0 10px 30px rgba(0,0,0,.25);max-width:240px}
+.hero .tag small{display:block;letter-spacing:.2em;text-transform:uppercase;font-size:10px;color:#5d6f75;font-weight:700}
+.hero .tag b{font-size:17px;display:block;line-height:1.2}
+.hero .tag span{font-size:13px;color:#0b6e6e;font-weight:600}
+@media (max-width:860px){.hero .w{grid-template-columns:1fr;padding-top:40px;padding-bottom:44px}.hero .tag{left:10px}}
+/* secciones */
+section.s{padding:72px 0;border-bottom:1px solid var(--line)}
+.sh{display:flex;align-items:baseline;gap:14px;margin-bottom:28px;flex-wrap:wrap}
+.sh .n{width:34px;height:34px;border-radius:50%;background:var(--coral);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-weight:800;flex:none;align-self:center}
+.sh h2{margin:0;font-size:clamp(24px,3.2vw,34px);color:var(--navy);letter-spacing:-.01em}
+.sh p{margin:0;color:var(--muted);flex-basis:100%;padding-left:48px}
+@media (max-width:600px){.sh p{padding-left:0}}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:860px){.grid3{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px}
+.card h3{margin:10px 0 8px;color:var(--navy);font-size:20px}
+.card p{margin:0;color:var(--muted)}
+.ic{width:46px;height:46px;border-radius:12px;background:var(--mint);display:flex;align-items:center;justify-content:center}
+.ic svg{width:26px;height:26px;stroke:var(--teal);fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+/* video */
+.vid{background:#0e2326;border-radius:20px;overflow:hidden;aspect-ratio:16/9;position:relative;box-shadow:0 14px 40px rgba(0,0,0,.18)}
+.vid video{width:100%;height:100%;display:block;background:#000}
+.vid .soon{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;color:#cfe9e4;text-align:center;padding:20px;background:linear-gradient(135deg,#0b6e6e,#14303a)}
+.vid .soon b{font-size:22px;color:#fff}
+/* portafolio */
+.proj{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:center;margin-bottom:56px}
+.proj:last-child{margin-bottom:0}
+.proj.rev>div:first-child{order:2}
+@media (max-width:860px){.proj{grid-template-columns:1fr}.proj.rev>div:first-child{order:0}}
+.proj .lbl{display:inline-block;background:var(--coral);color:#fff;border-radius:20px;padding:3px 12px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
+.proj h3{font-size:28px;color:var(--navy);margin:12px 0 4px}
+.proj .meta{color:var(--teal);font-weight:600;margin-bottom:12px}
+.proj ul{padding-left:20px;margin:12px 0 0}
+.proj li{margin-bottom:6px}
+.proj li b{color:var(--navy)}
+/* maqueta de app con datos ficticios */
+.app{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;box-shadow:0 16px 40px rgba(0,0,0,.12);font-size:13px}
+.app .bar{background:#14303a;color:#fff;display:flex;align-items:center;gap:6px;padding:9px 12px}
+.app .bar i{width:10px;height:10px;border-radius:50%;background:#e2543a;display:block}
+.app .bar i:nth-child(2){background:#f2b544}.app .bar i:nth-child(3){background:#3fb3aa}
+.app .bar span{margin-left:10px;font-weight:700;font-size:12px;opacity:.9}
+.app .tabs{display:flex;gap:4px;padding:8px 10px;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.app .tabs b{padding:5px 10px;border-radius:8px;font-weight:600;color:var(--muted)}
+.app .tabs b.on{background:var(--teal);color:#fff}
+.app .kpi{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:12px}
+.app .kpi div{background:var(--mint);border-radius:10px;padding:10px}
+.app .kpi small{color:var(--muted);display:block;font-size:11px}
+.app .kpi strong{font-size:20px;color:var(--navy)}
+.app table{width:100%;border-collapse:collapse}
+.app td,.app th{padding:7px 12px;border-top:1px solid var(--line);text-align:left}
+.app th{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+.app .ok{color:#178a5a;font-weight:700}.app .lo{color:var(--coral);font-weight:700}
+.app .note{font-size:11px;color:var(--muted);padding:8px 12px;border-top:1px solid var(--line)}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px;margin-top:22px}
+.gal figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;cursor:zoom-in}
+.gal img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.gal.v img{aspect-ratio:4/5}
+.gal figcaption{padding:8px 12px;font-size:13px;color:var(--muted)}
+.social{display:flex;gap:10px;flex-wrap:wrap;margin-top:16px}
+.social a{display:inline-flex;align-items:center;gap:8px;border:1.5px solid var(--teal);color:var(--teal);border-radius:30px;padding:8px 16px;text-decoration:none;font-weight:700;font-size:14px}
+.social a:hover{background:var(--teal);color:#fff}
+.brandbox{background:linear-gradient(135deg,#0b6e6e,#14303a);border-radius:18px;padding:28px;color:#e6f6f3;display:grid;gap:14px}
+.brandbox .row{display:flex;gap:10px;flex-wrap:wrap}
+.chip{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 14px;flex:1 1 140px}
+.chip b{display:block;color:#fff}
+.chip span{font-size:13px}
+/* trayectoria */
+.tl{position:relative;margin-left:10px;padding-left:28px;border-left:3px solid var(--line)}
+.job{position:relative;margin-bottom:28px}
+.job::before{content:"";position:absolute;left:-38px;top:5px;width:17px;height:17px;border-radius:50%;background:var(--card);border:3px solid var(--teal)}
+.job.now::before{background:var(--coral);border-color:var(--coral)}
+.job h3{margin:0;color:var(--navy);font-size:19px}
+.job .m{color:var(--teal);font-weight:600;font-size:14px;margin:2px 0 6px}
+.job ul{margin:0;padding-left:20px;color:var(--ink)}
+.older{display:grid;gap:0;margin-top:8px}
+.older div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px dashed var(--line);flex-wrap:wrap}
+.older b{color:var(--navy)}
+.older span{color:var(--muted);font-size:14px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+@media (max-width:860px){.two{grid-template-columns:1fr}}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}
+.tags span{background:var(--mint);color:var(--teal);border-radius:20px;padding:5px 12px;font-size:14px;font-weight:600}
+/* contacto */
+.warn{border:2px solid var(--coral);border-radius:18px;padding:26px;display:grid;grid-template-columns:54px 1fr;gap:18px;align-items:center;background:var(--card)}
+.warn .x{width:54px;height:54px;border-radius:50%;background:var(--coral);color:#fff;font-weight:800;font-size:26px;display:flex;align-items:center;justify-content:center}
+.warn h3{margin:0 0 4px;color:var(--navy)}
+footer{padding:28px 0;color:var(--muted);font-size:14px}
+footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;align-items:center}
+.bars{display:flex;gap:2px;align-items:flex-end;height:26px}
+.bars i{display:block;width:2px;background:var(--navy);height:100%}.bars i.w{width:4px}.bars i.s{height:80%}
+.clips{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin-top:14px}
+.clip{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.clip video{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0e2326}
+.clip div{padding:10px 14px}
+.clip b{color:var(--navy);display:block}
+.clip a{font-size:14px;font-weight:700;text-decoration:none}
+#mecanismos h4{margin:40px 0 4px;color:var(--navy);font-size:22px}
+#mecanismos p{margin:0;color:var(--muted)}
+/* visor */
+#vis{position:fixed;inset:0;background:rgba(5,15,17,.9);display:none;align-items:center;justify-content:center;z-index:50;padding:20px;cursor:zoom-out}
+#vis.on{display:flex}
+#vis img{max-height:90vh;max-width:100%;border-radius:10px}
+</style>
+</head>
+<body>
+
+<nav class="top"><div class="w">
+  <a class="logo" href="#inicio"><span class="cap"></span>Jaime Cifuentes E.<sup>®</sup></a>
+  <ul>
+    <li><a href="#video">Video</a></li>
+    <li><a href="#que-hago">Qué hago</a></li>
+    <li><a href="#portafolio">Portafolio</a></li>
+    <li><a href="#trayectoria">Trayectoria</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+</div></nav>
+
+<header class="hero" id="inicio"><div class="w">
+  <div>
+    <div class="kick">Químico farmacéutico · UC · Chile</div>
+    <h1>Jaime Cifuentes E.<sup>®</sup></h1>
+    <p class="sub">Farmacia clínica, sistemas de gestión de farmacia y contenido sobre medicamentos para redes sociales.</p>
+    <div class="pills">
+      <span class="pill">18+ años en farmacia</span>
+      <span class="pill">14 años en CAPREDENA</span>
+      <span class="pill">Creador de Farmapp</span>
+      <span class="pill">Diseño y redes · @farmapply</span>
+    </div>
+    <div class="btns">
+      <a class="btn p" href="Curriculum_Jaime_Cifuentes.pdf" download>Descargar currículum (PDF)</a>
+      <a class="btn g" href="https://www.linkedin.com/in/jaime-cifuentes-e-37b13022" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn g" href="#contacto">Contacto</a>
+    </div>
+  </div>
+  <div class="ph">
+    <img src="foto-ancha.jpg" alt="Jaime Cifuentes E., químico farmacéutico, en una farmacia">
+    <div class="tag"><small>Presentación</small><b>Liberación inmediata</b><span>Disponible para nuevos desafíos</span></div>
+  </div>
+</div></header>
+
+<section class="s" id="video"><div class="w">
+  <div class="sh"><span class="n">1</span><h2>Mi currículum en un minuto</h2><p>Un video corto con mi trayectoria, hecho por mí con las mismas herramientas que uso en @farmapply.</p></div>
+  <div class="vid" id="vidbox">
+    <video id="vcv" controls preload="metadata" poster="video-portada.jpg" playsinline>
+      <source src="curriculum.mp4" type="video/mp4">
+    </video>
+    <div class="soon" id="vsoon" hidden><b>Video en producción</b><span>Muy pronto aquí.</span></div>
+  </div>
+</div></section>
+
+<section class="s" id="que-hago"><div class="w">
+  <div class="sh"><span class="n">2</span><h2>Qué hago</h2><p>Tres áreas que se cruzan en mi trabajo diario.</p></div>
+  <div class="grid3">
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="9" width="18" height="7" rx="3.5" transform="rotate(-30 12 12.5)"/><path d="M9.5 7.2l3.5 6.1"/></svg></div>
+      <h3>Farmacia clínica</h3>
+      <p>Coordinación mensual de medicamentos e insumos por paciente hospitalizado, validación de recetas, pertinencia de convenios, control de psicotrópicos y estupefacientes, y acreditación de calidad.</p>
+    </div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4M7 9l3 3-3 3M12 15h5"/></svg></div>
+      <h3>Sistemas de gestión</h3>
+      <p>Diseño y programo Farmapp, un sistema web para inventario, compras, despacho y cobro a convenios en la red de farmacias de CAPREDENA. También automatizo con Excel, VBA y Outlook.</p>
+    </div>
+    <div class="card">
+      <div class="ic"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 9.5v5l4.5-2.5z"/></svg></div>
+      <h3>Contenido y diseño</h3>
+      <p>En @farmapply cuento la historia de los medicamentos y cómo funcionan: guion con evidencia, animación, edición, portadas e identidad visual para YouTube, Instagram y TikTok.</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="s" id="portafolio"><div class="w">
+  <div class="sh"><span class="n">3</span><h2>Portafolio</h2><p>Proyectos que he hecho de principio a fin.</p></div>
+
+  <div class="proj">
+    <div>
+      <span class="lbl">Sistema</span>
+      <h3>Farmapp</h3>
+      <div class="meta">Gestión de farmacia para la red CAPREDENA · julio 2026 – hoy · en desarrollo y pruebas</div>
+      <p>Lo diseño y programo para reunir en un solo lugar el trabajo diario de la farmacia, que antes dependía de planillas sueltas y correos.</p>
+      <ul>
+        <li><b>Inventario:</b> carga diaria, rotación, stock mínimo, pedido sugerido y vencimientos.</li>
+        <li><b>Compras:</b> órdenes de compra y recepción con lectura automática de facturas.</li>
+        <li><b>Despacho:</b> coordinación por paciente, adicionales, adelantos, recetas y hojas de entrega.</li>
+        <li><b>Convenios:</b> pertinencia ISL/INP, excepciones MUTUAL y respaldo del cobro.</li>
+        <li><b>Calidad:</b> estadísticas de consumo y farmacia clínica.</li>
+      </ul>
+    </div>
+    <div>
+      <div class="app" aria-label="Ilustración de la pantalla de inventario con datos ficticios">
+        <div class="bar"><i></i><i></i><i></i><span>Farmapp · Gestión</span></div>
+        <div class="tabs"><b class="on">Inventario</b><b>Compras</b><b>Despacho</b><b>Informes</b></div>
+        <div class="kpi">
+          <div><small>Productos activos</small><strong>412</strong></div>
+          <div><small>Bajo stock mínimo</small><strong style="color:var(--coral)">9</strong></div>
+          <div><small>Vencen en 90 días</small><strong>14</strong></div>
+        </div>
+        <table>
+          <tr><th>Producto</th><th>Stock</th><th>Mínimo</th><th>Estado</th></tr>
+          <tr><td>Paracetamol 500 mg comp.</td><td>1.840</td><td>1.200</td><td class="ok">OK</td></tr>
+          <tr><td>Omeprazol 20 mg cáps.</td><td>310</td><td>600</td><td class="lo">Pedir</td></tr>
+          <tr><td>Losartán 50 mg comp.</td><td>950</td><td>700</td><td class="ok">OK</td></tr>
+          <tr><td>Apósito 10 × 10 cm</td><td>45</td><td>80</td><td class="lo">Pedir</td></tr>
+        </table>
+        <div class="note">Ilustración con datos ficticios.</div>
+      </div>
+    </div>
+  </div>
+  <div class="gal" id="gal-farmapp"></div>
+
+  <div class="proj rev" style="margin-top:56px">
+    <div>
+      <span class="lbl">Contenido</span>
+      <h3>@farmapply</h3>
+      <div class="meta">Divulgación sobre medicamentos · YouTube, Instagram y TikTok · 2026 – hoy</div>
+      <p>Videos largos de YouTube que cuentan la historia de un medicamento como un documental, y reels cortos que explican para qué sirve y cómo actúa. Hago cada pieza completa:</p>
+      <ul>
+        <li><b>Guion:</b> investigación con base en evidencia y mecanismos explicados con precisión.</li>
+        <li><b>Animación y video:</b> escenas animadas, personajes, edición, música y cortinas.</li>
+        <li><b>Diseño gráfico:</b> portadas, miniaturas y piezas para historias.</li>
+        <li><b>Identidad visual:</b> logo, tipografía y estilo propio del canal.</li>
+      </ul>
+      <div class="social">
+        <a href="https://www.youtube.com/@farmapply" target="_blank" rel="noopener">YouTube</a>
+        <a href="https://www.instagram.com/farmapply" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.tiktok.com/@farmapply" target="_blank" rel="noopener">TikTok</a>
+      </div>
+    </div>
+    <div>
+      <div class="brandbox">
+        <div style="font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:700;color:#bfe6e0">Farmapply · los medicamentos y su historia</div>
+        <div style="font-size:26px;font-weight:800;color:#fff;line-height:1.15">De la idea al video publicado, sin intermediarios.</div>
+        <div class="row">
+          <div class="chip"><b>Videos largos</b><span>Historias tipo documental, 15 a 30 min</span></div>
+          <div class="chip"><b>Reels</b><span>Medicamentos explicados en 1 a 2 min</span></div>
+        </div>
+        <div class="row">
+          <div class="chip"><b>Miniaturas</b><span>Estilo revista, pruebas A/B</span></div>
+          <div class="chip"><b>Marca</b><span>Logo, tipografía y cortina animada</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <div class="gal" id="gal-farmapply"></div>
+  <div id="mecanismos">
+    <h4>Mecanismos animados</h4>
+    <p>Fragmentos breves de mis videos de YouTube. Cada uno lleva al video completo.</p>
+    <div class="clips" id="clips"></div>
+  </div>
+</div></section>
+
+<section class="s" id="trayectoria"><div class="w">
+  <div class="sh"><span class="n">4</span><h2>Trayectoria</h2></div>
+  <div class="tl">
+    <div class="job now">
+      <h3>Químico Farmacéutico, Farmacia del Centro de Salud y Rehabilitación Limache</h3>
+      <div class="m">CAPREDENA · julio 2019 – actualidad</div>
+      <ul>
+        <li>Responsable de la farmacia de un centro con hospitalización: coordinación mensual por paciente, despacho a los módulos, recetas, controlados y cobro a convenios.</li>
+        <li>Aplico la pertinencia de los convenios INP/ISL y MUTUAL, gestiono excepciones con jefatura y preparo los informes para asistencia social.</li>
+        <li>Capacito a auxiliares de farmacia y al equipo de enfermería en pedido y despacho.</li>
+        <li>Desde julio de 2026 desarrollo Farmapp para la red de farmacias.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Químico Farmacéutico, apoyo a la Dirección Técnica y Encargado de Acreditación de Farmacia</h3>
+      <div class="m">CAPREDENA · Centro de Salud Santiago y Centro de Rehabilitación Física La Florida · abril 2012 – junio 2019</div>
+      <ul>
+        <li>Apoyo a la dirección técnica: abastecimiento, control de stock, controlados y dispensación.</li>
+        <li>Encargado de la acreditación de calidad de la farmacia ante la Superintendencia de Salud.</li>
+      </ul>
+    </div>
+    <div class="job">
+      <h3>Antes de CAPREDENA</h3>
+      <div class="older">
+        <div><b>Director Técnico · Farmacias Jumbo</b><span>dic 2010 – ene 2012</span></div>
+        <div><b>Director Técnico · Farmacias Ahumada</b><span>may – nov 2010</span></div>
+        <div><b>Director Técnico · Farmacias Cruz Verde</b><span>2008 – abr 2010</span></div>
+        <div><b>Administrador part time · Farmacias Salcobrand</b><span>2005 – 2007</span></div>
+        <div><b>Centro de Información de Medicamentos y Toxicología · Farmacias Ahumada</b><span>2002 – 2004</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="two" style="margin-top:36px">
+    <div class="card">
+      <h3>Formación</h3>
+      <p><b style="color:var(--navy)">Químico Farmacéutico y Licenciado en Química y Farmacia</b><br>Pontificia Universidad Católica de Chile · 1994 – 2007</p>
+      <p style="margin-top:8px">Tesis de título: desarrollo de indicadores de calidad en seguimiento farmacoterapéutico.</p>
+    </div>
+    <div class="card">
+      <h3>Herramientas e idiomas</h3>
+      <div class="tags"><span>Excel avanzado y VBA</span><span>HTML y JavaScript</span><span>Edición de video</span><span>Animación</span><span>Diseño gráfico</span><span>Sistemas de farmacia</span></div>
+      <p style="margin-top:12px">Español nativo · Inglés nivel profesional</p>
+    </div>
+  </div>
+</div></section>
+
+<section class="s" id="contacto"><div class="w">
+  <div class="warn">
+    <div class="x">!</div>
+    <div>
+      <h3>Advertencias</h3>
+      <p style="margin:0 0 12px">Su uso prolongado puede producir procesos más ordenados, menos planillas sueltas y equipos que trabajan con la misma información. Ante cualquier duda, consulte directamente al químico farmacéutico.</p>
+      <div class="btns">
+        <a class="btn p" href="mailto:jcifuent@gmail.com">jcifuent@gmail.com</a>
+        <a class="btn" style="border-color:var(--teal);color:var(--teal)" href="https://www.linkedin.com/in/jaime-cifuentes-e-37b13022" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="w">
+  <span>Jaime Cifuentes E. · Químico Farmacéutico · Chile</span>
+  <div class="bars" aria-hidden="true"><i></i><i class="w"></i><i class="s"></i><i></i><i class="w s"></i><i></i><i class="w"></i><i class="s"></i><i></i><i class="w"></i><i></i><i class="s"></i><i class="w"></i><i></i></div>
+</div></footer>
+
+<div id="vis"><img alt=""></div>
+
+<script>
+/* Para agregar imágenes: copie el archivo en la carpeta indicada y súmelo a la lista. */
+var GALERIAS = {
+  'gal-farmapp': { carpeta: '', fotos: [
+    // ['inventario.jpg', 'Inventario y stock mínimo'],
+  ]},
+  'gal-farmapply': { carpeta: '', vertical: false, fotos: [
+    // ['miniatura-antineoplasicos.jpg', 'Miniatura · Del gas mostaza a la inmunoterapia'],
+  ]}
+};
+Object.keys(GALERIAS).forEach(function (id) {
+  var g = GALERIAS[id], el = document.getElementById(id);
+  if (!el) return;
+  if (!g.fotos.length) { el.remove(); return; }
+  if (g.vertical) el.classList.add('v');
+  g.fotos.forEach(function (f) {
+    var fig = document.createElement('figure'), im = new Image();
+    im.src = g.carpeta + f[0]; im.alt = f[1] || ''; im.loading = 'lazy';
+    im.onerror = function () { fig.remove(); };
+    fig.appendChild(im);
+    if (f[1]) { var c = document.createElement('figcaption'); c.textContent = f[1]; fig.appendChild(c); }
+    fig.onclick = function () { var v = document.getElementById('vis'); v.querySelector('img').src = im.src; v.classList.add('on'); };
+    el.appendChild(fig);
+  });
+});
+document.getElementById('vis').onclick = function () { this.classList.remove('on'); };
+/* Fragmentos de mecanismos: archivo en , título, video de origen y enlace */
+var CLIPS = [
+  // ['mec-sulfa.mp4', 'Cómo una sulfa bloquea a la bacteria', 'El tinte rojo', 'https://www.youtube.com/@farmapply'],
+];
+(function () {
+  var box = document.getElementById('clips');
+  if (!CLIPS.length) { document.getElementById('mecanismos').remove(); return; }
+  CLIPS.forEach(function (c) {
+    var d = document.createElement('div'); d.className = 'clip';
+    d.innerHTML = '<video muted loop playsinline preload="metadata"></video><div><b></b><a target="_blank" rel="noopener"></a></div>';
+    var v = d.querySelector('video'); v.src = c[0];
+    v.onerror = function () { d.remove(); };
+    d.onmouseenter = function () { v.play(); }; d.onmouseleave = function () { v.pause(); };
+    v.onclick = function () { v.paused ? v.play() : v.pause(); };
+    d.querySelector('b').textContent = c[1];
+    var a = d.querySelector('a'); a.href = c[3]; a.textContent = 'Ver «' + c[2] + '» completo →';
+    box.appendChild(d);
+  });
+  if ('IntersectionObserver' in window) {
+    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? e.target.play() : e.target.pause(); }); }, {threshold: .6});
+    box.querySelectorAll('video').forEach(function (v) { io.observe(v); });
+  }
+})();
+/* Si el video aún no está, se muestra el aviso */
+(function () {
+  var v = document.getElementById('vcv'), s = document.getElementById('vsoon');
+  var src = v.querySelector('source');
+  src.addEventListener('error', function () { v.hidden = true; s.hidden = false; });
+})();
+</script>
+</body>
+</html>
