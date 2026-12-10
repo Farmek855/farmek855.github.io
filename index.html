@@ -153,6 +153,14 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;ali
 .reels{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;align-items:flex-start}
 .reels .instagram-media{flex:1 1 300px;max-width:400px!important;min-width:280px!important;margin:0!important;border-radius:14px!important}
 .reels blockquote{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.prod h4{margin:44px 0 4px;color:var(--navy);font-size:22px}
+.prod>p{margin:0;color:var(--muted)}
+.pg{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:14px}
+@media (max-width:700px){.pg{grid-template-columns:1fr}}
+.pg figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.pg video,.pg img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;background:#0e2326}
+.pg figcaption{padding:9px 13px;font-size:14px;color:var(--muted);line-height:1.35}
+.pg figcaption b{color:var(--navy);display:block;font-size:15px}
 /* visor */
 #vis{position:fixed;inset:0;background:rgba(5,15,17,.9);display:none;align-items:center;justify-content:center;z-index:50;padding:20px;cursor:zoom-out}
 #vis.on{display:flex}
@@ -299,6 +307,30 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;ali
     </div>
   </div>
   <div class="gal" id="gal-farmapply"></div>
+  <div class="prod" id="produccion">
+    <h4>Mecanismos en 3D</h4>
+    <p>Así explico cómo actúa un medicamento: animaciones fotorrealistas, sin texto, que acompañan la narración.</p>
+    <div class="pg">
+        <figure><video src="mec-paba.mp4" poster="mec-paba.jpg" muted loop playsinline preload="none"></video><figcaption><b>La bacteria fabrica ácido fólico</b>La enzima recibe el PABA y libera ácido fólico. Video de las sulfas.</figcaption></figure>
+        <figure><video src="mec-sulfa.mp4" poster="mec-sulfa.jpg" muted loop playsinline preload="none"></video><figcaption><b>La sulfa bloquea la enzima</b>Ocupa el sitio activo y el PABA ya no puede entrar. Video de las sulfas.</figcaption></figure>
+        <figure><video src="mec-celula.mp4" poster="mec-celula.jpg" muted loop playsinline preload="none"></video><figcaption><b>Por qué no daña nuestras células</b>Nosotros obtenemos el ácido fólico de los alimentos; la bacteria tiene que fabricarlo.</figcaption></figure>
+        <figure><video src="mec-viruela.mp4" poster="mec-viruela.jpg" muted loop playsinline preload="none"></video><figcaption><b>Virus de la viruela</b>Partículas del virus en la sangre. Video de Jenner y la primera vacuna.</figcaption></figure>
+    </div>
+    <h4>Historia en animación</h4>
+    <p>Recreaciones de época con personajes que mantienen su apariencia en todo el video.</p>
+    <div class="pg">
+        <figure><video src="toon-domagk.mp4" poster="toon-domagk.jpg" muted loop playsinline preload="none"></video><figcaption><b>Gerhard Domagk</b>Primer plano dramático. Video de las sulfas.</figcaption></figure>
+        <figure><video src="toon-laboratorio.mp4" poster="toon-laboratorio.jpg" muted loop playsinline preload="none"></video><figcaption><b>El laboratorio de Domagk</b>Compara el tinte rojo del tubo con el ratón de la jaula.</figcaption></figure>
+        <figure><video src="toon-pasillo.mp4" poster="toon-pasillo.jpg" muted loop playsinline preload="none"></video><figcaption><b>El pasillo del hospital</b>Escena en gouache con luz de época.</figcaption></figure>
+        <figure><video src="toon-jenner.mp4" poster="toon-jenner.jpg" muted loop playsinline preload="none"></video><figcaption><b>Edward Jenner</b>La primera vacunación, en estilo pintura de época.</figcaption></figure>
+    </div>
+    <h4>Marca y personajes</h4>
+    <p>Identidad visual del canal.</p>
+    <div class="pg">
+        <figure><video src="logo-cortina.mp4" poster="logo-cortina.jpg" muted loop playsinline preload="none"></video><figcaption><b>Logo y cortina animada</b>La cápsula reloj de arena: las tabletas caen desde las plantas.</figcaption></figure>
+        <figure><img src="avatar.jpg" alt="El químico farmapply" loading="lazy"><figcaption><b>El químico farmapply</b>Avatar del canal, presente en los reels.</figcaption></figure>
+    </div>
+  </div>
   <div id="mecanismos">
     <h4>Videos de YouTube</h4>
     <p>Historia de los medicamentos y mecanismos de acción animados.</p>
@@ -412,6 +444,14 @@ Object.keys(GALERIAS).forEach(function (id) {
 document.getElementById('vis').onclick = function () { this.classList.remove('on'); };
 
 
+</script>
+<script>
+(function () {
+  var vs = document.querySelectorAll('.pg video');
+  if (!('IntersectionObserver' in window)) { vs.forEach(function (v) { v.setAttribute('controls', ''); }); return; }
+  var io = new IntersectionObserver(function (es) { es.forEach(function (e) { if (e.isIntersecting) { var p = e.target.play(); if (p && p.catch) p.catch(function () {}); } else e.target.pause(); }); }, {threshold: .5});
+  vs.forEach(function (v) { io.observe(v); });
+})();
 </script>
 <script async src="https://www.instagram.com/embed.js"></script>
 </body>
