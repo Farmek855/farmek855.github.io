@@ -148,6 +148,11 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;ali
 .clip a{font-size:14px;font-weight:700;text-decoration:none}
 #mecanismos h4{margin:40px 0 4px;color:var(--navy);font-size:22px}
 #mecanismos p{margin:0;color:var(--muted)}
+.yt{display:grid;grid-template-columns:repeat(auto-fill,minmax(320px,1fr));gap:16px;margin-top:14px}
+.yt iframe{width:100%;aspect-ratio:16/9;border:0;border-radius:14px;background:#0e2326}
+.reels{display:flex;flex-wrap:wrap;gap:16px;margin-top:14px;align-items:flex-start}
+.reels .instagram-media{flex:1 1 300px;max-width:400px!important;min-width:280px!important;margin:0!important;border-radius:14px!important}
+.reels blockquote{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
 /* visor */
 #vis{position:fixed;inset:0;background:rgba(5,15,17,.9);display:none;align-items:center;justify-content:center;z-index:50;padding:20px;cursor:zoom-out}
 #vis.on{display:flex}
@@ -196,8 +201,8 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;ali
     <video id="vcv" controls preload="metadata" poster="video-portada.jpg" playsinline>
       <source src="curriculum.mp4" type="video/mp4">
     </video>
-    <div class="soon" id="vsoon" hidden><b>Video en producción</b><span>Muy pronto aquí.</span></div>
   </div>
+  <p style="margin:10px 0 0;font-size:14px"><a href="curriculum.mp4" download>Descargar el video (MP4, 4 MB)</a></p>
 </div></section>
 
 <section class="s" id="que-hago"><div class="w">
@@ -295,9 +300,19 @@ footer .w{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;ali
   </div>
   <div class="gal" id="gal-farmapply"></div>
   <div id="mecanismos">
-    <h4>Mecanismos animados</h4>
-    <p>Fragmentos breves de mis videos de YouTube. Cada uno lleva al video completo.</p>
-    <div class="clips" id="clips"></div>
+    <h4>Videos de YouTube</h4>
+    <p>Historia de los medicamentos y mecanismos de acción animados.</p>
+    <div class="yt">
+      <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/9VCEwNvoxjQ" title="Video de @farmapply en YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+      <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/hQb83QZAH2M" title="Video de @farmapply en YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+      <iframe loading="lazy" src="https://www.youtube-nocookie.com/embed/yE8tVmQ1ARs" title="Video de @farmapply en YouTube" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen></iframe>
+    </div>
+    <h4>Reels</h4>
+    <p>Medicamentos explicados en uno o dos minutos.</p>
+    <div class="reels">
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgnxQ0xhMfL/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/DgnxQ0xhMfL/" target="_blank" rel="noopener">Ver el reel en Instagram</a></blockquote>
+      <blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DgKrYPeNzs0/" data-instgrm-version="14"><a href="https://www.instagram.com/reel/DgKrYPeNzs0/" target="_blank" rel="noopener">Ver el reel en Instagram</a></blockquote>
+    </div>
   </div>
 </div></section>
 
@@ -395,35 +410,9 @@ Object.keys(GALERIAS).forEach(function (id) {
   });
 });
 document.getElementById('vis').onclick = function () { this.classList.remove('on'); };
-/* Fragmentos de mecanismos: archivo en , título, video de origen y enlace */
-var CLIPS = [
-  // ['mec-sulfa.mp4', 'Cómo una sulfa bloquea a la bacteria', 'El tinte rojo', 'https://www.youtube.com/@farmapply'],
-];
-(function () {
-  var box = document.getElementById('clips');
-  if (!CLIPS.length) { document.getElementById('mecanismos').remove(); return; }
-  CLIPS.forEach(function (c) {
-    var d = document.createElement('div'); d.className = 'clip';
-    d.innerHTML = '<video muted loop playsinline preload="metadata"></video><div><b></b><a target="_blank" rel="noopener"></a></div>';
-    var v = d.querySelector('video'); v.src = c[0];
-    v.onerror = function () { d.remove(); };
-    d.onmouseenter = function () { v.play(); }; d.onmouseleave = function () { v.pause(); };
-    v.onclick = function () { v.paused ? v.play() : v.pause(); };
-    d.querySelector('b').textContent = c[1];
-    var a = d.querySelector('a'); a.href = c[3]; a.textContent = 'Ver «' + c[2] + '» completo →';
-    box.appendChild(d);
-  });
-  if ('IntersectionObserver' in window) {
-    var io = new IntersectionObserver(function (es) { es.forEach(function (e) { e.isIntersecting ? e.target.play() : e.target.pause(); }); }, {threshold: .6});
-    box.querySelectorAll('video').forEach(function (v) { io.observe(v); });
-  }
-})();
-/* Si el video aún no está, se muestra el aviso */
-(function () {
-  var v = document.getElementById('vcv'), s = document.getElementById('vsoon');
-  var src = v.querySelector('source');
-  src.addEventListener('error', function () { v.hidden = true; s.hidden = false; });
-})();
+
+
 </script>
+<script async src="https://www.instagram.com/embed.js"></script>
 </body>
 </html>
